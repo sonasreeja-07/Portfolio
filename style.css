@@ -1,0 +1,135 @@
+#navbar{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: black;
+}
+#n-left{
+    padding-left: 20px;
+    color:white;
+}
+#n-right{
+    color:white;
+    padding-right: 20px;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+}
+#a-ele{
+    padding:10px;
+}
+#home{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content: space-between;
+    height:100vh;
+    background-image: url("https://res.cloudinary.com/dwfzagw47/image/upload/v1782583269/the-illustration-graphic-consists-of-abstract-background-with-a-blue-gradient-dynamic-shapes-composition-eps10-perfect-for-presentation-background-website-landing-page-wallpaper-vector_ph0djd.jpg");
+    background-repeat: no-repeat;   
+    background-size: cover;         
+    background-position: center;
+}
+#h-left{
+    color:white;
+    display:flex;
+    flex-direction: column;
+    padding-left:30px;
+}
+#h-right{
+    padding-right: 50px;
+}
+#about{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-between;
+    min-height:100vh;
+    height:auto;
+    padding:30px 0;
+    background-image: url("https://res.cloudinary.com/dwfzagw47/image/upload/v1782584086/4k-technologic-background-loopable-blue_b3v01r.jpg");
+    background-repeat: no-repeat;   
+    background-size: cover;         
+    background-position: center;
+}
+#i2{
+    padding-left: 20px;
+    height:300px;
+    width:300px;
+}
+#skillsandcertificates{
+   display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content: space-between;
+    height:100vh;
+    background-color: rgb(19, 19, 54);
+    gap:40px;
+    background-image: url("https://res.cloudinary.com/dwfzagw47/image/upload/v1782584485/5577479_nzpcfj.png");
+    background-repeat: no-repeat;   
+    background-size: cover;        
+    background-position: center;
+
+}
+#img{
+    display: flex;
+    flex-direction: row;
+    
+}
+#projects{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(48, 27, 67);
+    height:50vh;
+    text-align: center;
+    color:white;
+    padding-top: 50px;
+    background-image: url("https://res.cloudinary.com/dwfzagw47/image/upload/v1782584656/pngtree-vector-dark-blue-geometric-cascading-background-image_520707_m2f1p3.jpg");
+    background-repeat: no-repeat;   
+    background-size: cover;         
+    background-position: center;
+}
+#skills{
+    color:white;
+    padding-left:80px;
+}
+#certificates{
+    color:white;
+    padding-right:80px;
+
+}
+#contact{
+    background-image: url("https://res.cloudinary.com/dwfzagw47/image/upload/v1782583848/360_F_508779720_mevGw0UiCDurA6A195ayIk5sxaGFwuEu_zbstcq.jpg");
+    background-repeat: no-repeat;   /* prevents tiling */
+    background-size: cover;         /* scales image to cover entire area */
+    background-position: center;
+}
+@media (max-width: 600px) {
+  #home {
+    flex-direction: column; /* stack items vertically */
+    text-align: center;
+  }
+  #h-left, #h-right {
+    width: 100%; /* full width on phone */
+    padding: 10px;
+  }
+  #navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+  #n-right a {
+    display: block;
+    margin: 5px 0;
+  }
+  #about{
+    flex-direction:column;
+    height:auto;
+    min-height:100vh;
+    padding:20px;
+    text-align: center;
+}
+  #a-left,#a-right{
+    width: 100%; /* full width on phone */
+    padding: 10px;
+    height:auto ;
+  }
+}
